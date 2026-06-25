@@ -1,0 +1,220 @@
+
+.connectionLayer {
+  inset: 0;
+  height: 100%;
+  pointer-events: none;
+  position: absolute;
+  width: 100%;
+}
+
+.connectionLayer line {
+  stroke: var(--color-primary);
+  stroke-linecap: round;
+  stroke-width: 3;
+}
+
+.canvasHint {
+  color: #52657a;
+  font-weight: 700;
+  left: 50%;
+  position: absolute;
+  text-align: center;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(420px, 80%);
+}
+
+.graphNode {
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+  display: grid;
+  gap: 3px;
+  min-height: 72px;
+  padding: 10px;
+  position: absolute;
+  text-align: left;
+  width: 148px;
+  z-index: 2;
+}
+
+.graphNode.connector {
+  background: #fff;
+  color: var(--color-text);
+}
+
+.graphNode.cable {
+  align-content: center;
+  background: linear-gradient(90deg, var(--color-accent-warm) 0 14px, var(--color-primary) 14px calc(100% - 14px), var(--color-accent-warm) calc(100% - 14px));
+  border-color: var(--color-primary-deep);
+  border-radius: var(--radius-pill);
+  color: #fff;
+  min-height: 54px;
+  padding: 8px 20px;
+  width: 220px;
+}
+
+.graphNode.cable::before,
+.graphNode.cable::after {
+  background: var(--color-warn-bg);
+  border: 2px solid var(--color-primary-deep);
+  border-radius: 50%;
+  content: "";
+  height: 18px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+}
+
+.graphNode.cable::before {
+  left: -9px;
+}
+
+.graphNode.cable::after {
+  right: -9px;
+}
+
+.graphNode.cable span,
+.graphNode.cable strong {
+  margin-left: 8px;
+  margin-right: 8px;
+  text-align: center;
+}
+
+.graphNode.selected,
+.graphNode.pending {
+  outline: 4px solid rgba(244, 200, 74, 0.65);
+}
+
+.graphNode span {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.graphNode strong {
+  font-size: 0.84rem;
+}
+
+.harnessSummary {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 14px;
+}
+
+.harnessSummary > div {
+  background: #f8fbfe;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+}
+
+.detailPanel {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  margin-top: 14px;
+  padding: 14px;
+}
+
+.detailsTableWrap {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+
+.nodeQuantityBar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.nodeQuantityBar label {
+  max-width: 220px;
+}
+
+.detailsTable {
+  border-collapse: collapse;
+  min-width: 720px;
+  width: 100%;
+}
+
+.detailsTable th,
+.detailsTable td {
+  border-bottom: 1px solid #e3eaf0;
+  padding: 9px 10px;
+  text-align: left;
+}
+
+.detailsTable th {
+  background: #eef7fc;
+  color: #315b76;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+.detailsTable input {
+  min-height: 32px;
+  width: 84px;
+}
+
+.tableButton {
+  border: 1px solid #e3b1aa;
+  border-radius: 999px;
+  padding: 6px 10px;
+}
+
+.harnessSummary span {
+  color: var(--color-muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.historyFilters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+  min-width: min(520px, 100%);
+}
+
+.historyFilters .searchInput {
+  flex: 1 1 300px;
+  min-width: min(300px, 100%);
+}
+
+.historyFilters select {
+  flex: 0 0 180px;
+  min-width: 180px;
+  width: auto;
+}
+
+.historyList {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.historyCard {
+  padding: var(--space-3);
+}
+
+.historyEmpty {
+  align-items: center;
+  background: rgba(248, 251, 254, 0.9);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-md);
+  color: var(--color-muted);
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  padding: var(--space-4);
+}
+
+.historyEmpty strong {
+  color: var(--color-primary-ink);
+}

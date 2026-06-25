@@ -1,0 +1,231 @@
+
+.backupSize p {
+  color: var(--color-muted);
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.importPreview {
+  background: #f8fbfe;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 10px;
+}
+
+.importPreview > span {
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  overflow-wrap: anywhere;
+}
+
+.importPreview dl {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+}
+
+.importPreview dl div {
+  background: #fff;
+  border: 1px solid #e3edf5;
+  border-radius: var(--radius-sm);
+  padding: 7px 8px;
+}
+
+.backupActions button,
+.fileButton {
+  background: #eef7fc;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-pill);
+  color: var(--color-primary-deep);
+  font-weight: 700;
+  text-align: center;
+}
+
+.fileButton input {
+  display: none;
+}
+
+.editorPanel {
+  background: #f4f9fc;
+  border-top: 1px solid var(--color-border);
+  min-width: 0;
+  padding: 14px;
+}
+
+.editMessage {
+  background: #eef7fc;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-primary-deep);
+  font-size: 0.82rem;
+  margin: 0 0 12px;
+  padding: 9px 10px;
+}
+
+.kitEditorPanel {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  margin-top: 12px;
+}
+
+.editorHeader,
+.variantEditorHeader {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  min-width: 0;
+}
+
+.editGrid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin-bottom: 14px;
+  min-width: 0;
+}
+
+.editorFile {
+  align-items: center;
+  justify-content: center;
+}
+
+.variantEditorList,
+.kitPartEditorList {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+
+.variantEditor,
+.kitPartEditor {
+  align-items: end;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  padding: 10px;
+}
+
+.variantEditor {
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+}
+
+.kitPartEditor {
+  grid-template-columns: minmax(220px, 1fr) minmax(120px, 160px) auto;
+}
+
+.historyPage {
+  display: grid;
+}
+
+.harnessPage {
+  display: grid;
+}
+
+.harnessPanel {
+  overflow: hidden;
+}
+
+.harnessMeta {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1.2fr 1fr 160px;
+  margin-bottom: 18px;
+}
+
+.hubModeBanner {
+  background: var(--color-warn-bg);
+  border: 1px solid #e8ca58;
+  border-radius: var(--radius-md);
+  color: #4f3c00;
+  font-weight: 800;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+}
+
+.graphBuilder {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 260px minmax(0, 1fr);
+  min-width: 0;
+  overflow: hidden;
+}
+
+.cataloguePalette {
+  background: #f8fbfe;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  display: grid;
+  gap: 10px;
+  max-height: 560px;
+  overflow: auto;
+  padding: 12px;
+}
+
+.cataloguePalette h3 {
+  margin: 0;
+}
+
+.palettePicker {
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  display: grid;
+  gap: 10px;
+  padding: 10px;
+}
+
+.palettePicker button {
+  background: #eef7fc;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-pill);
+  color: var(--color-primary-deep);
+  font-weight: 800;
+  min-height: 36px;
+}
+
+.paletteList {
+  display: grid;
+  gap: 8px;
+}
+
+.paletteItem {
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-left: 5px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  cursor: grab;
+  display: grid;
+  gap: 3px;
+  padding: 9px;
+}
+
+.paletteItem.cable {
+  border-left-color: var(--color-accent-warm);
+}
+
+.paletteItem span {
+  color: var(--color-muted);
+  font-size: 0.78rem;
+}
+
+.graphCanvas {
+  background:
+    linear-gradient(#dfeaf2 1px, transparent 1px),
+    linear-gradient(90deg, #dfeaf2 1px, transparent 1px),
+    #f4f9fc;
+  background-size: 28px 28px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  min-height: 560px;
+  overflow: hidden;
+  position: relative;
+}

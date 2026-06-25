@@ -1,0 +1,222 @@
+
+.kitTop p {
+  margin: 2px 0 0;
+}
+
+.kitCard h3 {
+  color: var(--color-primary-ink);
+  font-size: 1rem;
+}
+
+.kitFacts {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: repeat(2, 1fr);
+  margin: var(--space-3) 0;
+}
+
+.kitFacts div {
+  background: rgba(255, 255, 255, 0.74);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+}
+
+.kitFacts div,
+.variantRow dl div {
+  min-width: 0;
+}
+
+dt,
+dd {
+  margin: 0;
+}
+
+dd {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.partList,
+.historyDetails {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.partList span,
+.statusPill,
+.historyDetails span {
+  background: #edf7fd;
+  border: 1px solid #d8eaf5;
+  border-radius: var(--radius-pill);
+  color: #315b76;
+  font-size: 0.78rem;
+  padding: 5px 8px;
+}
+
+.statusPill {
+  background: #e7f4fb;
+  border-color: #c7e4f4;
+  color: var(--color-primary-deep);
+  font-weight: 800;
+}
+
+.statusControl {
+  margin: 0;
+}
+
+.statusControl select {
+  background: #e7f4fb;
+  border: 1px solid #c7e4f4;
+  border-radius: var(--radius-pill);
+  color: var(--color-primary-deep);
+  font-size: 0.78rem;
+  font-weight: 800;
+  min-height: 31px;
+  padding: 4px 26px 4px 10px;
+  width: 100%;
+}
+
+.srOnly {
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  position: absolute;
+  width: 1px;
+}
+
+.qtyControl {
+  align-items: center;
+  display: grid;
+  flex: 0 0 auto;
+  grid-template-columns: 28px 46px 28px;
+}
+
+.qtyControl button {
+  background: #eff7fc;
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-primary-deep);
+  height: 32px;
+}
+
+.qtyControl input {
+  border-left: 0;
+  border-radius: 0;
+  border-right: 0;
+  min-height: 32px;
+  padding: 4px;
+  text-align: center;
+}
+
+.qtyControl button:first-child {
+  border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+}
+
+.qtyControl button:last-child {
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.catalogueTable {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.tableHead,
+.rowSummary {
+  display: grid;
+  grid-template-columns: minmax(110px, 0.8fr) minmax(120px, 0.85fr) minmax(180px, 1.5fr) minmax(78px, 0.5fr);
+  min-width: 0;
+}
+
+.tableHead {
+  color: var(--color-muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0 14px;
+  text-transform: uppercase;
+}
+
+.rowSummary {
+  align-items: center;
+  background: linear-gradient(180deg, #ffffff, #fbfdff);
+  border: 0;
+  border-radius: var(--radius-lg);
+  gap: var(--space-2);
+  padding: 13px 14px;
+  text-align: left;
+  width: 100%;
+}
+
+.rowSummary > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.rowSummary:hover {
+  background: #f2f9fd;
+}
+
+.rowSummary strong {
+  color: var(--color-primary-deep);
+}
+
+.rowDetails {
+  background: #f4f9fc;
+  border-top: 1px solid var(--color-border);
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: minmax(140px, 170px) minmax(0, 1fr);
+  min-width: 0;
+  padding: var(--space-3);
+}
+
+.photoPlaceholder {
+  align-items: center;
+  aspect-ratio: 4 / 3;
+  background:
+    linear-gradient(135deg, rgba(7, 82, 143, 0.12), rgba(42, 167, 223, 0.1)),
+    #edf7fd;
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-md);
+  color: #40566f;
+  display: flex;
+  justify-content: center;
+  padding: 14px;
+  text-align: center;
+  background-position: center;
+  background-size: cover;
+}
+
+.photoPlaceholder[style] span {
+  background: rgba(7, 82, 143, 0.78);
+  border-radius: var(--radius-pill);
+  color: #fff;
+  padding: 6px 10px;
+}
+
+.variantList {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.kitTools {
+  border-top: 1px solid #e7edf2;
+  margin-top: 10px;
+  padding-top: 10px;
+}
+
+.variantRow {
+  align-items: center;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  display: grid;
+  gap: 12px;
+  grid-template-columns: minmax(160px, 1fr) minmax(180px, 1.2fr) auto;
+  min-width: 0;
+  padding: 10px;
+}

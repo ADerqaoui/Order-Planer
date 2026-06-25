@@ -1,0 +1,144 @@
+
+.historyEmpty button {
+  background: #fff;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-pill);
+  color: var(--color-primary-deep);
+  font-weight: 800;
+  padding: 8px 12px;
+}
+
+.historySummary {
+  display: grid;
+  grid-template-columns: minmax(210px, 1.2fr) minmax(120px, 0.8fr) auto auto auto auto;
+}
+
+.historySummary > div:first-child {
+  display: grid;
+  gap: 3px;
+}
+
+.historySummary strong {
+  color: var(--color-primary-ink);
+}
+
+.jiraChip {
+  background: #e8f6fd;
+  border: 1px solid #bee3f5;
+  border-radius: var(--radius-pill);
+  color: var(--color-primary);
+  display: inline-flex;
+  font-weight: 800;
+  margin-right: 6px;
+  padding: 2px 7px;
+}
+
+.orderState {
+  border-radius: var(--radius-pill);
+  display: inline-flex;
+  font-size: 0.72rem !important;
+  font-weight: 900;
+  margin-top: 3px;
+  padding: 3px 8px;
+  width: fit-content;
+}
+
+.orderState.draft {
+  background: var(--color-warn-bg);
+  border: 1px solid #ead16f;
+  color: #6f5405;
+}
+
+.orderState.active {
+  background: #e8f6fd;
+  border: 1px solid #bee3f5;
+  color: var(--color-primary-deep);
+}
+
+.orderState.done {
+  background: var(--color-good-bg);
+  border: 1px solid #add9bd;
+  color: var(--color-good);
+}
+
+.orderState.archived {
+  background: #eef2f5;
+  border: 1px solid #d6dee5;
+  color: var(--color-muted);
+}
+
+.historyActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.historyActions button {
+  background: #eef7fc;
+  color: var(--color-primary-deep);
+}
+
+.historyDetails {
+  border-top: 1px solid #e4ebf1;
+  margin-top: 12px;
+  padding-top: 12px;
+}
+
+@media (max-width: 1100px) {
+  .plannerGrid,
+  .kitGrid,
+  .graphBuilder,
+  .harnessSummary {
+    grid-template-columns: 1fr;
+  }
+
+  .rightColumn {
+    max-height: none;
+    overflow: visible;
+    position: static;
+  }
+}
+
+@media (max-width: 760px) {
+  .appShell {
+    padding: 10px;
+  }
+
+  .heroBar,
+  .sectionHeader,
+  .historyFilters,
+  .editorHeader,
+  .variantEditorHeader {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .summaryStrip,
+  .metaGrid,
+  .harnessMeta,
+  .editGrid,
+  .tableHead,
+  .rowSummary,
+  .rowDetails,
+  .variantRow,
+  .variantRow dl,
+  .variantEditor,
+  .kitPartEditor,
+  .historySummary {
+    grid-template-columns: 1fr;
+  }
+
+  .tableHead {
+    display: none;
+  }
+
+  .orderLine {
+    grid-template-columns: 1fr;
+  }
+
+  .stickyPanel {
+    max-height: none;
+    overflow: visible;
+    position: static;
+  }
+}

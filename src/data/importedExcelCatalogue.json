@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "excel-cable-jack-single",
+    "family": "HFM connector",
+    "partNumber": "",
+    "description": "Cable jack single",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "imageDataUrl": "/imported-excel/parts-catalogue-row-05.png",
+    "variants": [
+      {
+        "id": "excel-var-cable-jack-single-base",
+        "label": "Base item",
+        "partNumber": "",
+        "description": "Cable jack single",
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 5.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-cable-jack-double",
+    "family": "HFM connector",
+    "partNumber": "",
+    "description": "Cable jack double",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "imageDataUrl": "/imported-excel/parts-catalogue-row-06.png",
+    "variants": [
+      {
+        "id": "excel-var-cable-jack-double-base",
+        "label": "Base item",
+        "partNumber": "",
+        "description": "Cable jack double",
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 6.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-cable-jack-double-vertical",
+    "family": "HFM connector",
+    "partNumber": "",
+    "description": "Cable jack double vertical",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "imageDataUrl": "/imported-excel/parts-catalogue-row-07.png",
+    "variants": [
+      {
+        "id": "excel-var-cable-jack-double-vertical-base",
+        "label": "Base item",
+        "partNumber": "",
+        "description": "Cable jack double vertical",
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 7.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-cable-jack-quad",
+    "family": "HFM connector",
+    "partNumber": "",
+    "description": "Cable jack Quad",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "imageDataUrl": "/imported-excel/parts-catalogue-row-08.png",
+    "variants": [
+      {
+        "id": "excel-var-cable-jack-quad-base",
+        "label": "Base item",
+        "partNumber": "",
+        "description": "Cable jack Quad",
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 8.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-cable-jack-quad-with-clip-slot",
+    "family": "HFM connector",
+    "partNumber": "",
+    "description": "Cable jack Quad with clip slot",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "imageDataUrl": "/imported-excel/parts-catalogue-row-09.png",
+    "variants": [
+      {
+        "id": "excel-var-cable-jack-quad-with-clip-slot-base",
+        "label": "Base item",
+        "partNumber": "",
+        "description": "Cable jack Quad with clip slot",
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 9.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-cable-jack-single-2-mqs",
+    "family": "HFM connector",
+    "partNumber": "",
+    "description": "Cable jack single +2 MQS",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "imageDataUrl": "/imported-excel/parts-catalogue-row-10.png",
+    "variants": [
+      {
+        "id": "excel-var-cable-jack-single-2-mqs-base",
+        "label": "Base item",
+        "partNumber": "",
+        "description": "Cable jack single +2 MQS",
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 10.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-cable-plug-single",
+    "family": "HFM connector",
+    "partNumber": "",
+    "description": "Cable plug single",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "imageDataUrl": "/imported-excel/parts-catalogue-row-11.png",
+    "variants": [
+      {
+        "id": "excel-var-cable-plug-single-base",
+        "label": "Base item",
+        "partNumber": "",
+        "description": "Cable plug single",
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 11.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-cable-plug-single-with-clip-slot",
+    "family": "HFM connector",
+    "partNumber": "",
+    "description": "Cable plug single with clip slot",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "imageDataUrl": "/imported-excel/parts-catalogue-row-12.png",
+    "variants": [
+      {
+        "id": "excel-var-cable-plug-single-with-clip-slot-base",
+        "label": "Base item",
+        "partNumber": "",
+        "description": "Cable plug single with clip slot",
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 12.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-cable-plug-double-with-clip-slot",
+    "family": "HFM connector",
+    "partNumber": "",
+    "description": "Cable plug double with clip slot",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "imageDataUrl": "/imported-excel/parts-catalogue-row-13.png",
+    "variants": [
+      {
+        "id": "excel-var-cable-plug-double-with-clip-slot-base",
+        "label": "Base item",
+        "partNumber": "",
+        "description": "Cable plug double with clip slot",
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 13.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-cable-plug-quad-with-clip-slot",
+    "family": "HFM connector",
+    "partNumber": "",
+    "description": "Cable plug quad with clip slot",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "imageDataUrl": "/imported-excel/parts-catalogue-row-14.png",
+    "variants": [
+      {
+        "id": "excel-var-cable-plug-quad-with-clip-slot-base",
+        "label": "Base item",
+        "partNumber": "",
+        "description": "Cable plug quad with clip slot",
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 14.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-hfm-cable-jack-to-jack-nohouse",
+    "family": "HFM cable",
+    "partNumber": "WT-3154",
+    "description": "HFM cable Jack to Jack nohouse",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "imageDataUrl": "/imported-excel/parts-catalogue-row-15.png",
+    "variants": [
+      {
+        "id": "excel-var-hfm-cable-jack-to-jack-nohouse-1000",
+        "label": "1 m",
+        "partNumber": "WT-3154",
+        "description": "HFM cable Jack to Jack nohouse, 1 m",
+        "lengthMm": 1000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 15.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      },
+      {
+        "id": "excel-var-hfm-cable-jack-to-jack-nohouse-2000",
+        "label": "2 m",
+        "partNumber": "",
+        "description": "HFM cable Jack to Jack nohouse, 2 m",
+        "lengthMm": 2000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 16.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-hfm-cable-plug-to-plug-nohouse",
+    "family": "HFM cable",
+    "partNumber": "WT-5549",
+    "description": "HFM cable Plug to Plug Nohouse",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "imageDataUrl": "/imported-excel/parts-catalogue-row-17.png",
+    "variants": [
+      {
+        "id": "excel-var-hfm-cable-plug-to-plug-nohouse-1000",
+        "label": "1 m",
+        "partNumber": "WT-5549",
+        "description": "HFM cable Plug to Plug Nohouse, 1 m",
+        "lengthMm": 1000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 17.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      },
+      {
+        "id": "excel-var-hfm-cable-plug-to-plug-nohouse-2000",
+        "label": "2 m",
+        "partNumber": "",
+        "description": "HFM cable Plug to Plug Nohouse, 2 m",
+        "lengthMm": 2000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 18.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-hfm-jack-fakra-plug",
+    "family": "Fakra adapter",
+    "partNumber": "",
+    "description": "HFM Jack -Fakra Plug",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "imageDataUrl": "/imported-excel/parts-catalogue-row-19.png",
+    "variants": [
+      {
+        "id": "excel-var-hfm-jack-fakra-plug-1000",
+        "label": "1 m",
+        "partNumber": "",
+        "description": "HFM Jack -Fakra Plug, 1 m",
+        "lengthMm": 1000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 19.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      },
+      {
+        "id": "excel-var-hfm-jack-fakra-plug-2000",
+        "label": "2 m",
+        "partNumber": "",
+        "description": "HFM Jack -Fakra Plug, 2 m",
+        "lengthMm": 2000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 20.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-quad2quad",
+    "family": "HFM cable",
+    "partNumber": "WT-5664",
+    "description": "Quad2Quad",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "imageDataUrl": "/imported-excel/parts-catalogue-row-21.png",
+    "variants": [
+      {
+        "id": "excel-var-quad2quad-1000",
+        "label": "1 m",
+        "partNumber": "WT-5664",
+        "description": "Quad2Quad, 1 m",
+        "lengthMm": 1000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 21.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      },
+      {
+        "id": "excel-var-quad2quad-2000",
+        "label": "2 m",
+        "partNumber": "",
+        "description": "Quad2Quad, 2 m",
+        "lengthMm": 2000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 22.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-hfm-cable-jack-to-plug-nohouse",
+    "family": "HFM cable",
+    "partNumber": "",
+    "description": "HFM cable Jack to Plug Nohouse",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "variants": [
+      {
+        "id": "excel-var-hfm-cable-jack-to-plug-nohouse-1000",
+        "label": "1 m",
+        "partNumber": "",
+        "description": "HFM cable Jack to Plug Nohouse, 1 m",
+        "lengthMm": 1000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 27.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      },
+      {
+        "id": "excel-var-hfm-cable-jack-to-plug-nohouse-2000",
+        "label": "2 m",
+        "partNumber": "",
+        "description": "HFM cable Jack to Plug Nohouse, 2 m",
+        "lengthMm": 2000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 28.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-hfm-jack-nohouse-fakra-plug-w-house",
+    "family": "Fakra adapter",
+    "partNumber": "",
+    "description": "HFM Jack Nohouse - Fakra Plug w/house",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "variants": [
+      {
+        "id": "excel-var-hfm-jack-nohouse-fakra-plug-w-house-500",
+        "label": "0.5 m",
+        "partNumber": "",
+        "description": "HFM Jack Nohouse - Fakra Plug w/house, 0.5 m",
+        "lengthMm": 500,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 29.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      },
+      {
+        "id": "excel-var-hfm-jack-nohouse-fakra-plug-w-house-1000",
+        "label": "1 m",
+        "partNumber": "",
+        "description": "HFM Jack Nohouse - Fakra Plug w/house, 1 m",
+        "lengthMm": 1000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 30.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      },
+      {
+        "id": "excel-var-hfm-jack-nohouse-fakra-plug-w-house-2000",
+        "label": "2 m",
+        "partNumber": "",
+        "description": "HFM Jack Nohouse - Fakra Plug w/house, 2 m",
+        "lengthMm": 2000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 31.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-hfm-jack-nohouse-fakra-jack-w-house",
+    "family": "Fakra adapter",
+    "partNumber": "",
+    "description": "HFM Jack nohouse - Fakra jack w/house",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "variants": [
+      {
+        "id": "excel-var-hfm-jack-nohouse-fakra-jack-w-house-500",
+        "label": "0.5 m",
+        "partNumber": "",
+        "description": "HFM Jack nohouse - Fakra jack w/house, 0.5 m",
+        "lengthMm": 500,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 32.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      },
+      {
+        "id": "excel-var-hfm-jack-nohouse-fakra-jack-w-house-1000",
+        "label": "1 m",
+        "partNumber": "",
+        "description": "HFM Jack nohouse - Fakra jack w/house, 1 m",
+        "lengthMm": 1000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 33.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      },
+      {
+        "id": "excel-var-hfm-jack-nohouse-fakra-jack-w-house-2000",
+        "label": "2 m",
+        "partNumber": "",
+        "description": "HFM Jack nohouse -Fakra jack w/house, 2 m",
+        "lengthMm": 2000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 34.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-h-mtd-cable-jack-to-jack-nohouse",
+    "family": "H-MTD cable",
+    "partNumber": "",
+    "description": "H-MTD cable Jack to Jack nohouse",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "variants": [
+      {
+        "id": "excel-var-h-mtd-cable-jack-to-jack-nohouse-1000",
+        "label": "1 m",
+        "partNumber": "",
+        "description": "H-MTD cable Jack to Jack nohouse, 1 m",
+        "lengthMm": 1000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 35.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      },
+      {
+        "id": "excel-var-h-mtd-cable-jack-to-jack-nohouse-2000",
+        "label": "2 m",
+        "partNumber": "",
+        "description": "H-MTD cable Jack to Jack nohouse, 2 m",
+        "lengthMm": 2000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 36.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-h-mtd-cable-plug-to-plug-nohouse",
+    "family": "H-MTD cable",
+    "partNumber": "",
+    "description": "H-MTD cable Plug to Plug Nohouse",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "variants": [
+      {
+        "id": "excel-var-h-mtd-cable-plug-to-plug-nohouse-1000",
+        "label": "1 m",
+        "partNumber": "",
+        "description": "H-MTD cable Plug to Plug Nohouse, 1 m",
+        "lengthMm": 1000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 37.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      },
+      {
+        "id": "excel-var-h-mtd-cable-plug-to-plug-nohouse-2000",
+        "label": "2 m",
+        "partNumber": "",
+        "description": "H-MTD cable Plug to Plug Nohouse, 2 m",
+        "lengthMm": 2000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 38.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-h-mtd-cable-jack-to-plug-nohouse",
+    "family": "H-MTD cable",
+    "partNumber": "",
+    "description": "H-MTD cable Jack to Plug Nohouse",
+    "supplier": "Wiretronic AB",
+    "unitPrice": null,
+    "leadTimeDays": null,
+    "drawingRef": "",
+    "imageLabel": "Imported Excel photo",
+    "variants": [
+      {
+        "id": "excel-var-h-mtd-cable-jack-to-plug-nohouse-1000",
+        "label": "1 m",
+        "partNumber": "",
+        "description": "H-MTD cable Jack to Plug Nohouse, 1 m",
+        "lengthMm": 1000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 39.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      },
+      {
+        "id": "excel-var-h-mtd-cable-jack-to-plug-nohouse-2000",
+        "label": "2 m",
+        "partNumber": "",
+        "description": "H-MTD cable Jack to Plug Nohouse, 2 m",
+        "lengthMm": 2000,
+        "supplier": "Wiretronic AB",
+        "unitPrice": null,
+        "leadTimeDays": null,
+        "drawingRef": "",
+        "notes": "Imported from Parts Catalogue, row 40.",
+        "cableSpec": [
+          {
+            "conductor": "Center / pair A+",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          },
+          {
+            "conductor": "Shield / pair A-",
+            "colorCode": "",
+            "cableType": "Imported from Excel catalogue",
+            "signalName": "To be defined",
+            "gauge": ""
+          }
+        ]
+      }
+    ]
+  }
+]
